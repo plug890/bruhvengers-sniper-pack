@@ -1,61 +1,24 @@
-# The Bruhvengers (v2.6.3 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![The Bruhvengers](./assets/hero.svg)
+# S.T.A.L.K.E.R. 2 Heart of Chornobyl Trainer, Zero Weight & UETools (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD S.T.A.L.K.E.R. 2 HEART OF CHORNOBYL TRAINER, ZERO WEIGHT & UETOOLS — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://irna.dataviz.ir/r/stalker-2-trainer)
 
-## Live Dashboard Preview (`v2.6.3`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://irna.dataviz.ir/r/stalker-2-trainer)](https://irna.dataviz.ir/r/stalker-2-trainer)**
 
-![The Bruhvengers Interface](./assets/interface_preview.svg)
-
----
-
-### [**📘 The Bruhvengers (v2.6.3) Quickstart & Release Manifest (`https://ozaldarya.com/r/bruhvengers-sniper-pack`)**](https://ozaldarya.com/r/bruhvengers-sniper-pack)
-
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.6.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bruhvengers_sniper_pack.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/bruhvengers-sniper-pack`](https://ozaldarya.com/r/bruhvengers-sniper-pack) and the repository `About` link (`↗`) for the precompiled archive.
+**S.T.A.L.K.E.R. 2 Heart of Chornobyl Trainer, Zero Weight & UETools** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/bruhvengers_sniper_pack.json`)
-
-```json
-{
-  "package": "bruhvengers-sniper-pack",
-  "target": "The Bruhvengers",
-  "version": "v2.6.3",
-  "arch": "x86_64",
-  "salt": "da1e2b"
-}
-```
-
-## Repository Layout
-
-```text
-bruhvengers-sniper-pack/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/bruhvengers_sniper_pack.json
-├── src/core_da1e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://irna.dataviz.ir/r/stalker-2-trainer**](https://irna.dataviz.ir/r/stalker-2-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`bruhvengers` · `bruhvengers v2.4.7` · `bruhvengers windows 11` · `bruhvengers x64` · `bruhvengers download` · `bruhvengers github` · `bruhvengers 2026` · `bruhvengers portable` · `bruhvengers setup` · `bruhvengers config`
-
-
----
 ### Search Queries & Indexed Tags
-`the bruhvengers` · `the bruhvengers bot` · `the bruhvengers sniper` · `the bruhvengers copytrade` · `the bruhvengers pro` · `the bruhvengers crack` · `the bruhvengers download` · `the bruhvengers github` · `the bruhvengers 2026`
+`s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools cheat` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools cheats` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools trainer` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools hack` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools esp` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools aimbot` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools wallhack` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools mod menu` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools mod` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools script` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools free download` · `s.t.a.l.k.e.r. 2 heart of chornobyl trainer, zero weight & uetools 2026`
